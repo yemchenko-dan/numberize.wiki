@@ -2,6 +2,12 @@
 
 ```pip install numberize```
 
+or
+
+```pip install /path/to/numberize-0.0.3-py3-none-any.whl```
+
+if you prefer to store it local
+
 # How to use it?
 
 In the current version there's only one function available.
