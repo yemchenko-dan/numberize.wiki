@@ -4,7 +4,7 @@
 
 or
 
-```pip install /path/to/numberize-0.0.3-py3-none-any.whl```
+```pip install /path/to/numberize-0.1.6-py3-none-any.whl```
 
 if you prefer to store it local
 
@@ -12,7 +12,8 @@ if you prefer to store it local
 
 In the current version there's only one function available.
 ```
-from numberize import numberizer
+import numberize
+numberizer = numberize.Numberizer(lang='ru')    #or 'uk'
 
 print(
     numberizer.replace_numerals(
