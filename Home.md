@@ -13,7 +13,7 @@ if you prefer to store it local
 In the current version there's only one function available.
 ```
 import numberize
-numberizer = numberize.Numberizer(lang='ru')    #or 'uk'
+numberizer = numberize.Numberizer(lang='ru')    #or 'uk', 'en'
 
 print(
     numberizer.replace_numerals(
@@ -33,6 +33,7 @@ It's that simple
 # Links
 Used morphological analyzer:
 * https://github.com/kmike/pymorphy2 - Morphological analyzer / inflection engine for Russian and Ukrainian languages
+
 
 Feel free to add links to your projects, if they are using this library or related to it in any way:
 * https://github.com/volkovskey/exchange-rates-tg-bot - Bot for currency rates. Works in the background in group chat (and private messages) and converts the currency from your message to pre-configured currencies.
