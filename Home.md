@@ -4,7 +4,7 @@
 
 or
 
-```pip install /path/to/numberize-0.1.6-py3-none-any.whl```
+```pip install /path/to/numberize-1.0.0-py3-none-any.whl```
 
 if you prefer to store it local
 
